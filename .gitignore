@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.swp
+
+# Virtual environment
+venv/
+.env/
+
+# YOLO training outputs
+runs/
+*.pt
+
+# Dataset (optional: remove if you want dataset in repo)
+# leaf_dataset/images/
+# leaf_dataset/labels/
+
+# Output files
+detected_output.jpg
+output_detected.jpg
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/

@@ -1,0 +1,27 @@
+{
+  "version": "0.4.35",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "jamfal",
+      "text": "",
+      "points": [
+        [
+          168.7924528301887,
+          90.56603773584905
+        ],
+        [
+          352.7547169811321,
+          524.5283018867924
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "rectangle",
+      "flags": {}
+    }
+  ],
+  "imagePath": "jamfal_train.jpg",
+  "imageData": null,
+  "imageHeight": 600,
+  "imageWidth": 564
+}

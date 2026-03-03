@@ -1,0 +1,8 @@
+path: leaf_dataset
+
+train: images/train
+val: images/val
+
+names:
+  0: asopalav
+  1: jamfal

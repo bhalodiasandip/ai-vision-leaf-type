@@ -1,0 +1,27 @@
+{
+  "version": "0.4.35",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "asopalav",
+      "text": "",
+      "points": [
+        [
+          82.21518987341778,
+          43.0379746835443
+        ],
+        [
+          322.7215189873419,
+          758.2278481012657
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "rectangle",
+      "flags": {}
+    }
+  ],
+  "imagePath": "asopalav_train.jpg",
+  "imageData": null,
+  "imageHeight": 800,
+  "imageWidth": 410
+}
